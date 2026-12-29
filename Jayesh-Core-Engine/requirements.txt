@@ -1,0 +1,6 @@
+PyQt6
+ollama
+pandas
+openpyxl
+pypdf
+python-docx
